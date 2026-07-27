@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1597e5">
+  <title>局域通（Lan Tools）隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f9fc;
+      --surface: #ffffff;
+      --text: #17212b;
+      --muted: #5c6b78;
+      --line: #dce8ef;
+      --primary: #087fc4;
+      --primary-soft: #e7f5fd;
+      --shadow: 0 12px 32px rgba(31, 88, 122, 0.09);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #10171c;
+        --surface: #172128;
+        --text: #edf6fb;
+        --muted: #a8bac5;
+        --line: #2b3b45;
+        --primary: #62c5ff;
+        --primary-soft: #183849;
+        --shadow: none;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC",
+        "Microsoft YaHei", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      letter-spacing: 0;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    .header-inner,
+    main,
+    footer {
+      width: min(860px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .header-inner {
+      padding: 42px 0 36px;
+    }
+
+    .brand {
+      margin: 0 0 8px;
+      color: var(--primary);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 7vw, 48px);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 14px 0 0;
+      color: var(--muted);
+    }
+
+    main {
+      padding: 28px 0 56px;
+    }
+
+    .summary {
+      margin-bottom: 24px;
+      padding: 20px 22px;
+      border: 1px solid #b9def2;
+      border-radius: 8px;
+      background: var(--primary-soft);
+    }
+
+    .summary strong {
+      color: var(--primary);
+    }
+
+    article {
+      padding: 34px clamp(20px, 5vw, 48px);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    section + section {
+      margin-top: 36px;
+      padding-top: 30px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 23px;
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 10px 0;
+      padding-left: 22px;
+    }
+
+    li + li {
+      margin-top: 7px;
+    }
+
+    a {
+      color: var(--primary);
+      text-underline-offset: 3px;
+    }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: var(--primary-soft);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+
+    .english {
+      color: var(--muted);
+    }
+
+    .english h2,
+    .english h3 {
+      color: var(--text);
+    }
+
+    footer {
+      padding: 0 0 40px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .header-inner {
+        padding: 30px 0 26px;
+      }
+
+      main {
+        padding-top: 18px;
+      }
+
+      article {
+        padding-top: 26px;
+        padding-bottom: 26px;
+      }
+
+      section + section {
+        margin-top: 28px;
+        padding-top: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <p class="brand">局域通 · Lan Tools</p>
+      <h1>隐私政策</h1>
+      <p class="subtitle">开发者：Lemou-Memo · 生效日期：2026 年 7 月 27 日</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <strong>简要说明：</strong>
+      局域通无需注册账号，不包含广告或行为分析 SDK，也不把抓包记录、传输历史或设备备注上传到开发者服务器。
+      应用的大部分数据保存在当前 Android 设备上；网络诊断和用户主动发起的网络工具会与相应目标或第三方网络服务通信。
+    </div>
+
+    <article>
+      <section>
+        <h2>1. 适用范围</h2>
+        <p>
+          本隐私政策适用于由 Lemou-Memo 提供的“局域通”（英文名 Lan Tools，包名
+          <code>com.lan.tools</code>）Android 应用，说明应用如何访问、处理、保存和传输用户及设备数据。
+        </p>
+      </section>
+
+      <section>
+        <h2>2. 应用处理的数据</h2>
+        <h3>设备发现与识别</h3>
+        <p>
+          为发现同一局域网内的设备并在 IP 地址变化后继续识别已备注设备，应用会在本机读取 Android ID，
+          并将其作为设备标识发送给同一局域网内正在握手的局域通客户端。设备名称、IP 地址、端口、连接状态和用户添加的备注会保存在本机。
+        </p>
+
+        <h3>文件、文本与操作记录</h3>
+        <p>
+          当用户主动发送或接收文件、文本时，应用会处理所选择的内容、文件名称、大小、类型、来源或目标设备以及传输时间。
+          文本历史、运行日志和接收文件默认保存在当前设备中，不会自动上传到开发者服务器。
+        </p>
+
+        <h3>网络工具与诊断</h3>
+        <p>
+          Ping、端口扫描、HTTP 测试、自定义 TCP 和遥控器功能会处理用户填写或选择的目标地址、端口、请求参数、正文和响应结果。
+          网络诊断会处理本地网络接口、公网 IP、运营商、粗略地区以及 VPN、代理、Tor、数据中心和风险特征的检测结果。
+        </p>
+
+        <h3>定向抓包</h3>
+        <p>
+          用户明确选择目标应用并启动本地 VPN 后，局域通可能处理该目标应用的包名、目标域名或 IP、端口、协议、连接时间、流量大小，
+          以及在用户启用深度解析并安装本地证书后可解析的 HTTP/HTTPS 请求方法、请求头、请求正文、响应头和响应正文。
+          这些抓包记录保存在局域通的应用私有空间，不会发送给 Lemou-Memo。
+        </p>
+
+        <h3>应用设置</h3>
+        <p>
+          主题、语言、设备备注、遥控器配置、最近目标和其他偏好设置会保存在本机，用于恢复用户选择。
+        </p>
+      </section>
+
+      <section>
+        <h2>3. 数据传输与第三方服务</h2>
+        <p>局域通没有用于收集用户数据的开发者云端后台，也不出售用户数据。以下功能会产生必要的网络通信：</p>
+        <ul>
+          <li>附近设备发现、握手、文本和文件互传会直接连接同一局域网内的目标设备。</li>
+          <li>用户主动使用 Ping、端口扫描、HTTP 或 TCP 工具时，数据会发送至用户指定的网络目标。</li>
+          <li>网络连通性检测可能访问 Google、Cloudflare、百度和 QQ 的公开连通性地址。</li>
+          <li>公网 IP 查询可能访问 <code>api.ipify.org</code> 或 Cloudflare Trace。</li>
+          <li>公网 IP 的地区、运营商和网络风险分析会访问 <code>api.ipapi.is</code>，该服务会接收所查询的公网 IP。</li>
+          <li>定向抓包不会改变目标应用原本的服务提供方；目标应用的网络请求仍会发送给其原定接收方。</li>
+        </ul>
+        <p>
+          第三方服务将依据其各自的隐私政策处理收到的数据。局域通不会控制用户自行指定的服务器、局域网设备或被抓包应用的服务提供方。
+        </p>
+      </section>
+
+      <section>
+        <h2>4. 权限用途</h2>
+        <ul>
+          <li><strong>网络与 Wi-Fi 状态：</strong>用于显示网络状态、寻找局域网设备和执行网络工具。</li>
+          <li><strong>附近 Wi-Fi 设备：</strong>用于 Android 系统要求下的局域网设备发现，不用于获取精确位置。</li>
+          <li><strong>通知与前台服务：</strong>用于在定向抓包运行时显示持续通知。</li>
+          <li><strong>VPN 服务：</strong>仅在用户主动授权并启动定向抓包后，用于检查用户选择应用的网络流量。</li>
+          <li><strong>文件访问：</strong>通过 Android 系统文件选择器读取用户明确选择的文件，并保存用户接收的文件。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. 保存、删除与备份</h2>
+        <p>
+          应用数据主要保存在 Android 应用私有空间或应用专属文件目录中。局域通不在开发者服务器上设置这些数据的保留期限，
+          因为开发者不会接收这些记录。用户可在应用提供清理功能的页面删除相应记录，也可通过 Android 系统的“清除存储空间”删除全部应用数据，
+          或卸载应用以移除应用专属数据。
+        </p>
+        <p>
+          Android 系统可能根据用户的设备备份设置备份部分应用数据。用户可在系统设置中管理设备备份。
+          安装过本地抓包证书的用户还可以在 Android 的凭据或安全设置中移除该证书。
+        </p>
+      </section>
+
+      <section>
+        <h2>6. 安全措施与局限</h2>
+        <p>
+          应用使用 Android 应用隔离保存私有记录，并使用 HTTPS 访问支持 HTTPS 的外部诊断服务。
+          但局域网文件互传、设备握手、自定义 HTTP/TCP 及用户指定的服务可能使用明文连接。
+          请仅在可信网络中使用，并在发送敏感内容前确认目标设备和服务器身份。
+        </p>
+      </section>
+
+      <section>
+        <h2>7. 儿童隐私</h2>
+        <p>
+          局域通面向网络工具的一般用户，并非专为 13 周岁以下儿童设计。开发者不会有意收集儿童的个人信息。
+        </p>
+      </section>
+
+      <section>
+        <h2>8. 政策更新</h2>
+        <p>
+          当应用功能、数据处理方式或适用规则发生变化时，本政策可能更新。更新后的版本会发布在本页面，并修改页面顶部的生效日期。
+        </p>
+      </section>
+
+      <section>
+        <h2>9. 联系方式</h2>
+        <p>
+          对本政策、隐私或数据删除有疑问，可以通过
+          <a href="https://github.com/Lemou-Memo/lantools/issues">GitHub Issues</a>
+          联系 Lemou-Memo。请勿在公开问题中提交密码、抓包正文、证书、私钥或其他敏感信息。
+        </p>
+      </section>
+
+      <section class="english" lang="en">
+        <h2>Privacy Policy (English)</h2>
+        <p><strong>Developer:</strong> Lemou-Memo · <strong>Effective date:</strong> July 27, 2026</p>
+
+        <h3>Scope and summary</h3>
+        <p>
+          This policy applies to the Lan Tools Android application (<code>com.lan.tools</code>).
+          Lan Tools does not require an account and contains no advertising or behavioral analytics SDK.
+          Capture records, transfer history, device notes, and settings are stored primarily on the Android device
+          and are not uploaded to a developer-operated server.
+        </p>
+
+        <h3>Data processed by the app</h3>
+        <ul>
+          <li>
+            The Android ID is used as a local-network device identifier and may be sent to Lan Tools clients
+            during a LAN handshake. Device names, IP addresses, ports, status, and user-created notes are stored locally.
+          </li>
+          <li>
+            User-selected files and text, transfer metadata, history, received files, and runtime logs are processed
+            when the user initiates a transfer.
+          </li>
+          <li>
+            Ping, port scan, HTTP, and TCP tools process the destinations, ports, request content, and responses selected by the user.
+          </li>
+          <li>
+            Network diagnostics process network interfaces, public IP address, ISP, coarse IP-based region,
+            and VPN, proxy, Tor, hosting, or reputation indicators.
+          </li>
+          <li>
+            When the user starts the local VPN capture feature for a selected app, Lan Tools may process that app's
+            package name, destinations, protocols, timing, traffic totals, and, where deep inspection is enabled,
+            HTTP/HTTPS methods, headers, bodies, and responses. Capture records remain in the app's private storage
+            and are not sent to Lemou-Memo.
+          </li>
+          <li>Theme, language, remote-control profiles, recent targets, and other preferences are stored locally.</li>
+        </ul>
+
+        <h3>Network transfers and third parties</h3>
+        <p>
+          Lan Tools has no developer backend that collects user data and does not sell user data.
+          LAN discovery and transfers connect directly to nearby devices. User-initiated network tools connect to
+          destinations chosen by the user. Connectivity checks may contact public endpoints operated by Google,
+          Cloudflare, Baidu, and QQ. Public IP lookup may contact <code>api.ipify.org</code> or Cloudflare Trace,
+          and IP profile analysis contacts <code>api.ipapi.is</code>, which receives the queried public IP.
+          These services process information under their own policies.
+        </p>
+
+        <h3>Permissions</h3>
+        <p>
+          Network and Wi-Fi state permissions support diagnostics and LAN discovery. Nearby Wi-Fi permission supports
+          device discovery and is not used for precise location. Notification and foreground-service permissions keep
+          an active capture visible. VPN access is used only after the user authorizes and starts targeted capture.
+          Files are accessed through Android's user-mediated file selection and app-specific storage.
+        </p>
+
+        <h3>Retention, deletion, and security</h3>
+        <p>
+          Local records remain until the user clears them, clears the app's storage in Android settings, or uninstalls
+          the app. Android may back up some app data according to the user's system backup settings. A locally installed
+          capture certificate can be removed through Android credential or security settings.
+          Private records are protected by Android app isolation, and supported external diagnostics use HTTPS.
+          LAN transfers, handshakes, custom HTTP/TCP connections, or user-selected services may use cleartext transport,
+          so users should operate only on trusted networks.
+        </p>
+
+        <h3>Children and changes</h3>
+        <p>
+          Lan Tools is a general-purpose network utility and is not directed to children under 13.
+          This policy may be updated when features, data practices, or applicable requirements change.
+          The effective date at the top of this page will be updated accordingly.
+        </p>
+
+        <h3>Contact</h3>
+        <p>
+          Privacy and deletion inquiries may be submitted through
+          <a href="https://github.com/Lemou-Memo/lantools/issues">GitHub Issues</a>.
+          Do not include passwords, captured payloads, certificates, private keys, or other sensitive information in a public issue.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 Lemou-Memo · 局域通（Lan Tools）
+  </footer>
+</body>
+</html>
